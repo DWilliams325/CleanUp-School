@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clean Up & School Shopping</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🛍️ Clean-Up & School Shopping 🧼</h1>
+    <p class="intro">You’re invited to Getting Ready for School  ✨</p>
+
+    <div class="event-details">
+      <h2>📝 Plan:</h2>
+      <ul>
+        <li>Unpack the garage</li>
+        <li>Stop by Dollar Tree</li>
+        <li>Target & Walmart runs</li>
+        <li>Bath & Body Works</li>
+        <li>Steak 'n Shake dinner 🍔</li>
+        <li>Unwind with card games ♠️</li>
+      </ul>
+    </div>
+
+    <div class="rsvp">
+      <p><strong>Do you accept?</strong></p>
+      <button onclick="showDetails()">Yes! 🧃</button>
+    </div>
+
+    <div id="date-time" class="hidden">
+      <h3>🗓️ Date/Time:</h3>
+      <p>Monday, August 4th</p>
+      <p>Start: 11:00am</p>
+    </div>
+
+    <footer>
+      <p>✨ Let’s get ready for the school year – Damian</p>
+    </footer>
+  </div>
+
+  <script>
+    function showDetails() {
+      document.getElementById('date-time').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
